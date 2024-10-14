@@ -1,4 +1,6 @@
-## Check out the images below to see how the game looks. These screenshots showcase the game's start page, gameplay, and high score leaderboard.
+## Game Overview
+
+### Check out the images below to see how the game looks. These screenshots showcase the game's start page, gameplay, and high score leaderboard.
 
 <img width="1334" alt="Screenshot of the start page" src="https://github.com/user-attachments/assets/c878bd7b-dc83-405e-bd5d-49525c0ae0a6">
 <img width="1334" alt="Screenshot of gameplay" src="https://github.com/user-attachments/assets/db2e3dcc-cb2c-438e-ad1e-103795db528f">
